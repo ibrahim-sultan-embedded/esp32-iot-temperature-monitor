@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Espressif IoT Development Framework
 
 * [中文版](./README_CN.md)
@@ -129,3 +130,7 @@ This can be combined with other targets, ie `idf.py -p PORT erase-flash flash` w
 * [Check the Issues section on github](https://github.com/espressif/esp-idf/issues) if you find a bug or have a feature request. Please check existing Issues before opening a new one.
 
 * If you're interested in contributing to ESP-IDF, please check the [Contributions Guide](https://docs.espressif.com/projects/esp-idf/en/latest/contribute/index.html).
+=======
+# esp32-iot-temperature-monitor
+ESP32 IoT temperature monitoring system using DS18B20 sensor with WiFi and cloud integration.
+>>>>>>> 5d9c533258af8ecb0bf042abd7d4ab794b589be6
